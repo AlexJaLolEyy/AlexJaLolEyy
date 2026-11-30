@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
@@ -51,35 +51,35 @@
 
 ## Technologies & Tools _(Visual Comparison — Pick Option 1, 2, or 3)_
 
-### Option 1: `devicon` Grid with Labels _(Note: `cdn.jsdelivr.net` renders on GitHub; some IDE previews block it)_
+### Option 1: `devicon` Grid with Labels
 
 <table>
   <tr>
     <th align="left">Core Frontend &amp; UI/UX</th>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" /><br/><sub>TypeScript</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/react/react-original.svg" width="32" height="32" alt="React" /><br/><sub>React</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="32" height="32" alt="Next.js" /><br/><sub>Next.js</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="32" height="32" alt="Tailwind CSS" /><br/><sub>Tailwind</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" /><br/><sub>Figma</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/angular/angular-original.svg" width="32" height="32" alt="Angular" /><br/><sub>Angular</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" /><br/><sub>TypeScript</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="32" height="32" alt="React" /><br/><sub>React</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" width="32" height="32" alt="Next.js" /><br/><sub>Next.js</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="32" height="32" alt="Tailwind CSS" /><br/><sub>Tailwind</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" /><br/><sub>Figma</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="32" height="32" alt="Angular" /><br/><sub>Angular</sub></td>
   </tr>
   <tr>
     <th align="left">Backend &amp; Systems</th>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="32" height="32" alt="Node.js" /><br/><sub>Node.js</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="32" height="32" alt="Rust" /><br/><sub>Rust</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/java/java-original.svg" width="32" height="32" alt="Java" /><br/><sub>Java</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="32" height="32" alt="Spring" /><br/><sub>Spring</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" /><br/><sub>PostgreSQL</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg" width="32" height="32" alt="Prisma" /><br/><sub>Prisma</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="32" height="32" alt="Node.js" /><br/><sub>Node.js</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" width="32" height="32" alt="Rust" /><br/><sub>Rust</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="32" height="32" alt="Java" /><br/><sub>Java</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="32" height="32" alt="Spring" /><br/><sub>Spring</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" /><br/><sub>PostgreSQL</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" width="32" height="32" alt="Prisma" /><br/><sub>Prisma</sub></td>
   </tr>
   <tr>
     <th align="left">Infra, Testing &amp; Next</th>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" /><br/><sub>Docker</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" width="32" height="32" alt="Kubernetes" /><br/><sub>Kubernetes</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/jest/jest-plain.svg" width="32" height="32" alt="Jest" /><br/><sub>Jest</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" /><br/><sub>Git</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/unity/unity-original.svg" width="32" height="32" alt="Unity" /><br/><sub>Unity</sub></td>
-    <td align="center" width="84"><img src="https://cdn.jsdelivr.io/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="32" height="32" alt="C#" /><br/><sub>C#</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" /><br/><sub>Docker</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" width="32" height="32" alt="Kubernetes" /><br/><sub>Kubernetes</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jest/jest-plain.svg" width="32" height="32" alt="Jest" /><br/><sub>Jest</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="32" height="32" alt="Git" /><br/><sub>Git</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" width="32" height="32" alt="Unity" /><br/><sub>Unity</sub></td>
+    <td align="center" width="84"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="32" height="32" alt="C#" /><br/><sub>C#</sub></td>
   </tr>
 </table>
 
@@ -95,48 +95,39 @@
 
 ---
 
-### Option 3: `skillicons.dev` Grouped Rows with Tool Names
+### Option 3: `skillicons.dev` Borderless Grouped Rows with Tool Names
 
-**Core Frontend & UI/UX**
-<table>
-  <tr>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=ts" width="34" height="34" alt="TypeScript" /><br/><sub>TypeScript</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=react" width="34" height="34" alt="React" /><br/><sub>React</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=nextjs" width="34" height="34" alt="Next.js" /><br/><sub>Next.js</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=tailwind" width="34" height="34" alt="Tailwind CSS" /><br/><sub>Tailwind</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=figma" width="34" height="34" alt="Figma" /><br/><sub>Figma</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=angular" width="34" height="34" alt="Angular" /><br/><sub>Angular</sub></td>
-  </tr>
-</table>
+<div align="center">
 
-**Backend, Cloud & Data**
-<table>
-  <tr>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=nodejs" width="34" height="34" alt="Node.js" /><br/><sub>Node.js</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=rust" width="34" height="34" alt="Rust" /><br/><sub>Rust</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=java" width="34" height="34" alt="Java" /><br/><sub>Java</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=spring" width="34" height="34" alt="Spring" /><br/><sub>Spring</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=supabase" width="34" height="34" alt="Supabase" /><br/><sub>Supabase</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=postgres" width="34" height="34" alt="PostgreSQL" /><br/><sub>PostgreSQL</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=mongodb" width="34" height="34" alt="MongoDB" /><br/><sub>MongoDB</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=prisma" width="34" height="34" alt="Prisma" /><br/><sub>Prisma</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=graphql" width="34" height="34" alt="GraphQL" /><br/><sub>GraphQL</sub></td>
-  </tr>
-</table>
+**Core Frontend & UI/UX**  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,figma,angular&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,figma,angular&theme=light" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,figma,angular&theme=dark" height="44" alt="TypeScript, React, Next.js, Tailwind CSS, Figma, Angular" />
+</picture>  
+<sub>TypeScript · React · Next.js · Tailwind CSS · Figma · Angular</sub>
 
-**Infra, Testing & Exploring**
-<table>
-  <tr>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=aws" width="34" height="34" alt="AWS" /><br/><sub>AWS</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=docker" width="34" height="34" alt="Docker" /><br/><sub>Docker</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=kubernetes" width="34" height="34" alt="Kubernetes" /><br/><sub>Kubernetes</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=vercel" width="34" height="34" alt="Vercel" /><br/><sub>Vercel</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=jest" width="34" height="34" alt="Jest" /><br/><sub>Jest</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=git" width="34" height="34" alt="Git" /><br/><sub>Git</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=unity" width="34" height="34" alt="Unity" /><br/><sub>Unity</sub></td>
-    <td align="center" width="76"><img src="https://skillicons.dev/icons?i=cs" width="34" height="34" alt="C#" /><br/><sub>C#</sub></td>
-  </tr>
-</table>
+<br/>
+
+**Backend, Cloud & Data**  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,rust,java,spring,supabase,postgres,mongodb,prisma,graphql&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,rust,java,spring,supabase,postgres,mongodb,prisma,graphql&theme=light" />
+  <img src="https://skillicons.dev/icons?i=nodejs,rust,java,spring,supabase,postgres,mongodb,prisma,graphql&theme=dark" height="44" alt="Node.js, Rust, Java, Spring, Supabase, PostgreSQL, MongoDB, Prisma, GraphQL" />
+</picture>  
+<sub>Node.js · Rust · Java · Spring · Supabase · PostgreSQL · MongoDB · Prisma · GraphQL</sub>
+
+<br/>
+
+**Infra, Testing & Exploring**  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,docker,kubernetes,vercel,jest,git,unity,cs&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,docker,kubernetes,vercel,jest,git,unity,cs&theme=light" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,vercel,jest,git,unity,cs&theme=dark" height="44" alt="AWS, Docker, Kubernetes, Vercel, Jest, Git, Unity, C#" />
+</picture>  
+<sub>AWS · Docker · Kubernetes · Vercel · Jest · Git · Unity · C#</sub>
+
+</div>
 
 ---
 

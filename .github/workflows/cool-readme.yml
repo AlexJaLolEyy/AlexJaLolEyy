@@ -17,10 +17,22 @@ jobs:
       contents: write
 
     steps:
+      - name: Check for CARDS_TOKEN
+        id: check_token
+        run: |
+          if [ -z "${{ secrets.CARDS_TOKEN }}" ]; then
+            echo "has_token=false" >> $GITHUB_OUTPUT
+            echo "::notice::CARDS_TOKEN secret is not set. Add a Classic PAT (read:user, repo, read:org) as CARDS_TOKEN to generate Cool README cards."
+          else
+            echo "has_token=true" >> $GITHUB_OUTPUT
+          fi
+
       - name: Checkout profile repository
+        if: steps.check_token.outputs.has_token == 'true'
         uses: actions/checkout@v4
 
       - name: Generate Cool README Cards
+        if: steps.check_token.outputs.has_token == 'true'
         uses: pedrocatalao/github-cool-readme@v1
         with:
-          token: ${{ secrets.CARDS_TOKEN || secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.CARDS_TOKEN }}
