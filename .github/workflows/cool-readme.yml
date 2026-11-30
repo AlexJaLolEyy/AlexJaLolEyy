@@ -1,0 +1,26 @@
+name: Update Cool README Stats
+
+on:
+  push:
+    branches:
+      - rework/profile-v2
+    paths:
+      - .github/workflows/cool-readme.yml
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate Cool README Cards
+        uses: pedrocatalao/github-cool-readme@v1
+        with:
+          token: ${{ secrets.CARDS_TOKEN || secrets.GITHUB_TOKEN }}
