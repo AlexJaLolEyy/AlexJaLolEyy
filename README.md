@@ -1,87 +1,82 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Alex's Banner" width="100%"/>
-</p>
-
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=AlexJaLolEyy&style=for-the-badge&color=60598F&label=PROFILE%20VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Age-21-blue?style=for-the-badge" alt="Age" />
-  <img src="https://img.shields.io/badge/English-blue?style=for-the-badge" alt="English" />
-  <img src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1ec-1f1e7.svg" width="30" />
-  <img src="https://img.shields.io/badge/German-black?style=for-the-badge" alt="German" />
-  <img src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ea.svg" width="30" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <img src="./assets/header-light.svg" width="100%" alt="Alexander Benski, Frontend Engineer and UI/UX Designer in Nuremberg, Germany. Employed, open to the right opportunity." />
+</picture>
+
+<p>Frontend Engineer in Nuremberg, Germany · Next.js, React, TypeScript, Tailwind CSS · UI/UX design in Figma</p>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+  <img src="./assets/about-light.svg" width="100%" alt="About Alexander Benski: designs in Figma, ships in Next.js, focuses on spacing, motion and performance. Building at work and on side projects. Interests: Formula 1, Ferrari, T1 esports, Japan." />
+</picture>
+
+<br />
+
+<a href="https://github.com/AlexJaLolEyy/space-analyzer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-space-analyzer-dark.svg" />
+    <img src="./assets/project-space-analyzer-light.svg" width="100%" alt="Space Analyzer: modern Windows disk space tool with fast NTFS MFT scanning, treemap, sunburst, scan history, duplicates and cleanup. Stack: Tauri, Rust, React, TypeScript, Tailwind." />
+  </picture>
+</a>
+
+<br />
+
+<a href="https://github.com/AlexJaLolEyy/Regenbogenbande">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-regenbogenbande-dark.svg" />
+    <img src="./assets/project-regenbogenbande-light.svg" width="100%" alt="Regenbogenbande: friend-group media archive for clips, screenshots and quotes with upload editing, compression, stats and public guest view. Stack: Next.js, React, TypeScript, Docker, Kubernetes." />
+  </picture>
+</a>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-game-dark.svg" />
+  <img src="./assets/project-game-light.svg" width="100%" alt="Coming soon: untitled cozy incremental game in Unity 6 and C#, a calm hand-crafted idle experience." />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <img src="./assets/stack-light.svg" width="100%" alt="Technology stack: daily TypeScript, React, Next.js, Tailwind, Figma; backend Rust, Tauri, Supabase; infra AWS, Docker, Kubernetes, Vercel; exploring Unity and C#." />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+  <img src="./assets/activity-light.svg" width="100%" alt="GitHub activity: commits across active branches, yearly contributions including private work, and active repositories." />
+</picture>
+
+<br />
+
+<a href="mailto:alexanderbenski@gmail.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" />
+    <img src="./assets/btn-email-light.svg" width="240" alt="Email: alexanderbenski@gmail.com" />
+  </picture>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/alexander-benski">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" />
+    <img src="./assets/btn-linkedin-light.svg" width="240" alt="LinkedIn: Alexander Benski" />
+  </picture>
+</a>
+<br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-discord-dark.svg" />
+  <img src="./assets/btn-discord-light.svg" width="240" alt="Discord: alexjaloleyy" />
+</picture>
+&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" />
+  <img src="./assets/btn-portfolio-light.svg" width="240" alt="Portfolio: coming soon" />
+</picture>
+
 </div>
-
-
-<br/>
-
-<div align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=4000&pause=1000&color=B39DDB&center=true&vCenter=true&width=600&lines=React+%7C+Next.js+%7C+TypeScript;UI%2FUX+Enthusiast+%7C+Frontend+Developer;Always+learning%2C+always+building!" alt="Typing SVG" />
-</div>
-
-
-## 👤 About Me
-
-<!-- unfortunately we do need all of those divs here, for correct stlying -->
-<div align="center" >
-  <img src="assets/aboutme/infos-hobbies.svg" width="90%">
-</div>
-&nbsp;&nbsp;&nbsp;
-<div align="center">
-  <img src="assets/aboutme/character-focus.svg" width="90%">
-</div>
-&nbsp;&nbsp;&nbsp;
-<div align="center">
- <img src="assets/aboutme/quote.svg" width="90%">
-<div>
-
-
-## 📊 GitHub Stats & Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlexJaLolEyy&show_icons=true&theme=dracula&hide_border=true&bg_color=1a1a1a&title_color=B39DDB&text_color=F5F5F5&icon_color=B39DDB" alt="GitHub Stats" width="400" height="180"/>
-&nbsp;&nbsp;&nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlexJaLolEyy&theme=dracula&hide_border=true&background=1a1a1a&stroke=B39DDB&ring=B39DDB&fire=B39DDB&currStreakLabel=B39DDB" alt="GitHub Streak" width="405" height="180"/>
-</div>
-&nbsp;&nbsp;&nbsp;
-<div align="center">
-  <img src="https://raw.githubusercontent.com/AlexJaLolEyy/AlexJaLolEyy/output/github-snake-dark.svg" alt="Contribution Snake" width="400" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexJaLolEyy&layout=compact&theme=dracula&hide_border=true&bg_color=1a1a1a&title_color=B39DDB&text_color=F5F5F5" alt="Most Used Languages" width="405" height="180"/>
-</div>
-&nbsp;&nbsp;&nbsp;
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AlexJaLolEyy&theme=dracula&no-frame=true&margin-w=4&margin-h=4&column=8" alt="GitHub Trophies" />
-</p>
-
-<br/>
-
-## 🚀 Technologies & Tools
-
-<div align="center">
-  <img src="assets/technologies/frontend-backend.svg">
-  &nbsp;&nbsp;&nbsp;
-  <img src="assets/technologies/ui-databases-testing.svg">
-  &nbsp;&nbsp;&nbsp;
-  <img src="assets/technologies/docs-deployment-build.svg">
-  &nbsp;&nbsp;&nbsp;
-  <img src="assets/technologies/state-design-ide.svg">
-</div>
-
-<br/>
-
-## 🤝 Let's Connect
-
-<div align="center" style="display: flex; justify-content: center; gap: 20px;">
-  <a href="mailto:alexanderbenski@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/alexander-benski">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff" alt="LinkedIn" />
-  </a>
-</div>
-  &nbsp;&nbsp;&nbsp;
-<div align="center">
-  <img src="assets/Discord.svg" width="25%">
-</div>
- &nbsp;&nbsp;&nbsp;
-
-> _(Note: This README was fully written and styled by me - originally with advanced HTML / CSS. If you have any Questions, feel  free to contact me.)_
