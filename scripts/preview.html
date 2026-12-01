@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Profile palette checkpoint</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 24px; background: #0d1117; color: #e6edf3; }
+    h2 { margin-top: 32px; font-size: 1.1rem; }
+    .row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
+    .frame { padding: 12px; border-radius: 12px; border: 1px solid #30363d; }
+    .label { font-size: 12px; color: #8b949e; margin-bottom: 6px; }
+    code { background: #161b22; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Palette checkpoint</h1>
+  <p>Compare header + Space Analyzer cards. Set <code>DEFAULT_PALETTE</code> in <code>scripts/tokens.mjs</code> then run <code>node scripts/build.mjs</code>.</p>
+  <p><strong>A</strong> dusk steel (revised, less purple) · <strong>D</strong> deep sea · <strong>E</strong> forest · <strong>F</strong> wine · <strong>G</strong> frosted vanilla · <strong>B</strong> rosso · <strong>C</strong> teal</p>
+  <div id="root"></div>
+  <script>
+    const palettes = ['A','D','E','F','G','B','C'];
+    const root = document.getElementById('root');
+    for (const pid of palettes) {
+      const h = document.createElement('h2'); h.textContent = 'Palette ' + pid; root.appendChild(h);
+      for (const [bg, name] of [['#0d1117','dark'],['#ffffff','light']]) {
+        const row = document.createElement('div'); row.className = 'row';
+        for (const w of [1000, 390]) {
+          const frame = document.createElement('div'); frame.className = 'frame'; frame.style.background = bg; frame.style.width = w + 'px';
+          frame.innerHTML = '<div class="label">' + name + ' · ' + w + 'px</div>';
+          for (const card of ['header', 'project-space-analyzer']) {
+            const img = document.createElement('img');
+            img.src = './preview/' + pid + '/' + card + '-' + name + '.svg';
+            img.width = '100%';
+            img.alt = pid + ' ' + card;
+            frame.appendChild(img);
+          }
+          row.appendChild(frame);
+        }
+        root.appendChild(row);
+      }
+    }
+  </script>
+</body>
+</html>
