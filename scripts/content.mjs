@@ -18,11 +18,9 @@ export const PROJECTS = [
     name: 'Space Analyzer',
     href: 'https://github.com/AlexJaLolEyy/space-analyzer',
     status: 'v2 in progress',
-    lines: [
-      'A modern disk-space analyzer for Windows, built because the classics still',
-      'look like 2005. Reads the NTFS Master File Table directly for scans in seconds,',
-      'with treemap, sunburst and list views, scan history, duplicates and cleanup.',
-    ],
+    monogram: 'SA',
+    description:
+      'A modern disk-space analyzer for Windows. Reads the NTFS Master File Table directly for scans in seconds, with treemap, sunburst, scan history and duplicate cleanup.',
     stack: ['tauri', 'rust', 'react', 'typescript', 'tailwindcss'],
     alt:
       'Space Analyzer: modern Windows disk space tool with fast NTFS MFT scanning, treemap, sunburst, scan history, duplicates and cleanup. Stack: Tauri, Rust, React, TypeScript, Tailwind.',
@@ -32,102 +30,103 @@ export const PROJECTS = [
     name: 'Regenbogenbande',
     href: 'https://github.com/AlexJaLolEyy/Regenbogenbande',
     status: 'In development',
-    lines: [
-      'A private media archive for my friend group, so clips stop disappearing with',
-      'reset phones. Videos, screenshots and quotes each get their own layout, with',
-      'in-browser editing on upload, compression, stats and a public-only guest view.',
-    ],
+    monogram: 'RB',
+    description:
+      'A private media archive for my friend group. Clips, screenshots and quotes each get their own layout, with in-browser editing, compression and a public guest view.',
     stack: ['nextdotjs', 'react', 'typescript', 'docker', 'kubernetes'],
     alt:
-      'Regenbogenbande: friend-group media archive for clips, screenshots and quotes with upload editing, compression, stats and public guest view. Stack: Next.js, React, TypeScript, Docker, Kubernetes.',
+      'Regenbogenbande: friend-group media archive for clips, screenshots and quotes with upload editing, compression and public guest view. Stack: Next.js, React, TypeScript, Docker, Kubernetes.',
   },
 ];
 
 export const GAME = {
   label: 'COMING SOON',
-  title: 'Untitled cozy incremental game',
+  title: 'Cozy incremental',
   line: 'A calm, hand-crafted idle game about slowly growing something of your own.',
-  mono: 'Unity 6 · C#',
+  stack: ['unity', 'csharp'],
   alt:
-    'Coming soon: untitled cozy incremental game in Unity 6 and C#, a calm hand-crafted idle experience.',
+    'Coming soon: untitled cozy incremental game in Unity and C#, a calm hand-crafted idle experience.',
 };
 
 export const ABOUT = {
-  lines: [
-    'I design in Figma and ship in Next.js. I care about the details people feel',
-    'but rarely notice: spacing, motion, load time. Currently building products at',
-    'work and two of my own on the side.',
+  body:
+    'I take features from Figma mockup to production React code, so nothing gets lost between design and build. I care about the small things that make a product feel finished: spacing, motion and load times.',
+  interests: [
+    { mark: 'ferrari', title: 'Scuderia Ferrari', sub: 'Race weekends · LH #44' },
+    { mark: 't1', title: 'T1 · LoL', sub: 'Esports when time allows' },
   ],
-  footer: 'Formula 1 · Ferrari  ·  League esports · T1  ·  Next stop: Japan',
   alt:
-    'About Alexander Benski: designs in Figma, ships in Next.js, focuses on spacing, motion and performance. Building at work and on side projects. Interests: Formula 1, Ferrari, T1 esports, Japan.',
-};
-
-export const HEADER = {
-  label: "HEY, I'M",
-  name: 'Alexander Benski',
-  role: 'Frontend Engineer · UI/UX Designer',
-  status: 'Employed · open to the right opportunity',
-  location: 'Nuremberg, Germany',
-  langs: 'EN / DE',
-  alt: (age) =>
-    `Alexander Benski, Frontend Engineer and UI/UX Designer in Nuremberg, Germany. Employed, open to the right opportunity. ${age} years old, English and German.`,
+    'About Alexander Benski: designs in Figma, builds in Next.js. Off the clock: Scuderia Ferrari, T1 esports.',
 };
 
 export const STACK_ROWS = [
   {
-    label: 'DAILY',
-    tier: 'daily',
+    label: 'Frontend & Design',
     items: [
       { id: 'typescript', name: 'TypeScript' },
+      { id: 'javascript', name: 'JavaScript' },
       { id: 'react', name: 'React' },
       { id: 'nextdotjs', name: 'Next.js' },
       { id: 'tailwindcss', name: 'Tailwind CSS' },
+      { id: 'vite', name: 'Vite' },
+      { id: 'angular', name: 'Angular' },
       { id: 'figma', name: 'Figma' },
     ],
   },
   {
-    label: 'BACKEND & SYSTEMS',
-    tier: 'default',
+    label: 'Backend & Data',
     items: [
-      { id: 'nextdotjs', name: 'Next.js API' },
+      { id: 'nodedotjs', name: 'Node.js' },
+      { id: 'supabase', name: 'Supabase' },
       { id: 'rust', name: 'Rust' },
       { id: 'tauri', name: 'Tauri' },
-      { id: 'supabase', name: 'Supabase' },
-      { id: 'nodedotjs', name: 'Node.js' },
+      { id: 'openjdk', name: 'Java' },
+      { id: 'spring', name: 'Spring' },
+      { id: 'prisma', name: 'Prisma' },
     ],
   },
   {
-    label: 'INFRA & TOOLING',
-    tier: 'default',
+    label: 'Infra & Tooling',
     items: [
+      { id: 'vercel', name: 'Vercel' },
       { id: 'amazonaws', name: 'AWS' },
       { id: 'docker', name: 'Docker' },
       { id: 'kubernetes', name: 'Kubernetes' },
-      { id: 'vercel', name: 'Vercel' },
-      { id: 'jest', name: 'Jest' },
       { id: 'git', name: 'Git' },
+      { id: 'jest', name: 'Jest' },
     ],
   },
   {
-    label: 'EXPLORING',
-    tier: 'default',
+    label: 'Exploring',
     items: [
       { id: 'unity', name: 'Unity' },
       { id: 'csharp', name: 'C#' },
     ],
   },
-  {
-    label: 'BACKGROUND',
-    tier: 'muted',
-    caption: 'from my apprenticeship',
-    items: [
-      { id: 'angular', name: 'Angular' },
-      { id: 'openjdk', name: 'Java' },
-      { id: 'spring', name: 'Spring' },
-    ],
-  },
 ];
 
-export const README_INTRO =
-  'Frontend Engineer in Nuremberg, Germany · Next.js, React, TypeScript, Tailwind CSS · UI/UX design in Figma';
+const stackName = (id, fallback) =>
+  STACK_ROWS.flatMap((r) => r.items).find((i) => i.id === id)?.name ?? fallback;
+
+export const HEADER = {
+  label: "HEY, I'M",
+  name: 'Alexander Benski',
+  role: 'Frontend Engineer · UI/UX Designer',
+  tagline: 'Designing in Figma, shipping in Next.js.',
+  status: 'Currently building · always up for a chat',
+  location: 'Nuremberg, Germany',
+  langs: [
+    { flag: 'de', label: 'German' },
+    { flag: 'gb', label: 'English' },
+  ],
+  core: [
+    { id: 'nextdotjs', name: stackName('nextdotjs', 'Next.js') },
+    { id: 'typescript', name: stackName('typescript', 'TypeScript') },
+    { id: 'react', name: stackName('react', 'React') },
+    { id: 'figma', name: stackName('figma', 'Figma') },
+    { id: 'supabase', name: stackName('supabase', 'Supabase') },
+    { id: 'vercel', name: stackName('vercel', 'Vercel') },
+  ],
+  alt: (age, views) =>
+    `Alexander Benski, Frontend Engineer and UI/UX Designer in Nuremberg, Germany. Designing in Figma, shipping in Next.js. ${age} years old, German and English.${views != null ? ` ${views} profile views.` : ''}`,
+};

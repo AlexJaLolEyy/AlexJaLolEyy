@@ -1,6 +1,6 @@
 import { CONNECT } from '../../content.mjs';
-import { LAYOUT, TYPE } from '../../tokens.mjs';
-import { cardShell, esc, iconAt } from '../svg.mjs';
+import { brandOn } from '../contrast.mjs';
+import { arrowUpRight, cardShell, icon, measure, pill, text } from '../svg.mjs';
 
 /** @type {const} */
 const KEYS = ['email', 'linkedin', 'discord', 'portfolio'];
@@ -12,6 +12,11 @@ const ICON = {
   portfolio: 'vercel',
 };
 
+const W = 490;
+const H = 80;
+
+const LEFT_COL = new Set(['email', 'discord']);
+
 /**
  * @param {import('../../tokens.mjs').Theme} theme
  * @param {'dark'|'light'} mode
@@ -20,25 +25,29 @@ const ICON = {
 export function renderConnectButton(theme, mode, key) {
   const c = CONNECT[key];
   const id = `btn-${key}-${mode}`;
-  const w = LAYOUT.btnW;
-  const h = LAYOUT.btnH;
-  const pad = 16;
-  const muted = key === 'portfolio' || !c.href;
-  const subFill = muted ? theme.muted : theme.text;
+  const iconId = ICON[key];
+  const iconColor = key === 'portfolio' ? theme.muted : brandOn(iconId, theme);
+  const handleFill = key === 'portfolio' ? theme.muted : theme.text;
 
-  const inner = `
-<rect width="${w}" height="${h}" rx="12" fill="${theme.surface2}" stroke="${theme.border}"/>
-${iconAt(ICON[key], pad, 18, 20, theme.accent)}
-<text x="${pad + 32}" y="24" font-family="${TYPE.sans}" font-size="14" font-weight="600" fill="${theme.muted}">${esc(c.label.toUpperCase())}</text>
-<text x="${pad + 32}" y="${h - 16}" font-family="${TYPE.sans}" font-size="15" font-weight="500" fill="${subFill}">${esc(c.handle)}</text>`;
+  let extras = '';
+  if (key === 'email' || key === 'linkedin') {
+    extras = arrowUpRight(W - 24 - 16, 32, 16, theme.muted);
+  } else if (key === 'portfolio') {
+    const pillW = 28 + measure('Soon', 13, 600);
+    const soon = pill('Soon', { x: W - 24 - pillW, y: 26, h: 28, size: 13, theme });
+    extras = soon.svg;
+  }
+
+  const inner = `${icon(iconId, 24, 28, 24, iconColor)}${text(c.label.toUpperCase(), { x: 64, y: 34, size: 13, weight: 600, ls: 1.2, fill: theme.muted })}${text(c.handle, { x: 64, y: 58, size: 16, weight: 500, fill: handleFill })}${extras}`;
 
   return cardShell({
     id,
     title: c.label,
     desc: `${c.label}: ${c.handle}`,
-    w,
-    h,
+    w: W,
+    h: H,
     theme,
+    gutter: LEFT_COL.has(key) ? { right: 20 } : undefined,
     body: inner,
   });
 }

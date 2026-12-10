@@ -1,44 +1,112 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <title>Profile palette checkpoint</title>
-  <style>
-    body { font-family: system-ui, sans-serif; margin: 24px; background: #0d1117; color: #e6edf3; }
-    h2 { margin-top: 32px; font-size: 1.1rem; }
-    .row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
-    .frame { padding: 12px; border-radius: 12px; border: 1px solid #30363d; }
-    .label { font-size: 12px; color: #8b949e; margin-bottom: 6px; }
-    code { background: #161b22; padding: 2px 6px; border-radius: 4px; }
-  </style>
-</head>
-<body>
-  <h1>Palette checkpoint</h1>
-  <p>Compare header + Space Analyzer cards. Set <code>DEFAULT_PALETTE</code> in <code>scripts/tokens.mjs</code> then run <code>node scripts/build.mjs</code>.</p>
-  <p><strong>A</strong> dusk steel (revised, less purple) · <strong>D</strong> deep sea · <strong>E</strong> forest · <strong>F</strong> wine · <strong>G</strong> frosted vanilla · <strong>B</strong> rosso · <strong>C</strong> teal</p>
-  <div id="root"></div>
-  <script>
-    const palettes = ['A','D','E','F','G','B','C'];
-    const root = document.getElementById('root');
-    for (const pid of palettes) {
-      const h = document.createElement('h2'); h.textContent = 'Palette ' + pid; root.appendChild(h);
-      for (const [bg, name] of [['#0d1117','dark'],['#ffffff','light']]) {
-        const row = document.createElement('div'); row.className = 'row';
-        for (const w of [1000, 390]) {
-          const frame = document.createElement('div'); frame.className = 'frame'; frame.style.background = bg; frame.style.width = w + 'px';
-          frame.innerHTML = '<div class="label">' + name + ' · ' + w + 'px</div>';
-          for (const card of ['header', 'project-space-analyzer']) {
-            const img = document.createElement('img');
-            img.src = './preview/' + pid + '/' + card + '-' + name + '.svg';
-            img.width = '100%';
-            img.alt = pid + ' ' + card;
-            frame.appendChild(img);
-          }
-          row.appendChild(frame);
-        }
-        root.appendChild(row);
-      }
-    }
-  </script>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><title>Profile preview — marine, ice, cream</title>
+<style>body{font-family:system-ui;margin:24px;background:#0d1117} img{vertical-align:top;border:0}</style></head>
+<body><section style="max-width:850px;margin:0 auto 48px;padding:24px;border:1px solid #30363d;border-radius:12px">
+<h2 style="font-family:system-ui;color:#eee;margin-top:0">Accent compare (header + projects)</h2><div style="background:#0d1117;padding:16px;margin:0 0 16px;border:1px solid #30363d;border-radius:8px">
+<h3 style="font-family:system-ui;color:#eee;margin:0 0 12px">marine · dark</h3>
+<img src="./preview/marine/header-dark.svg" width="100%" alt=""/>
+<br /><br />
+<a href="https://github.com/AlexJaLolEyy/space-analyzer"><img src="./preview/marine/project-space-analyzer-dark.svg" width="36%" alt=""/></a><a href="https://github.com/AlexJaLolEyy/Regenbogenbande"><img src="./preview/marine/project-regenbogenbande-dark.svg" width="36%" alt=""/></a><img src="./preview/marine/project-game-dark.svg" width="28%" alt=""/>
+</div><div style="background:#ffffff;padding:16px;margin:0 0 16px;border:1px solid #30363d;border-radius:8px">
+<h3 style="font-family:system-ui;color:#111;margin:0 0 12px">marine · light</h3>
+<img src="./preview/marine/header-light.svg" width="100%" alt=""/>
+<br /><br />
+<a href="https://github.com/AlexJaLolEyy/space-analyzer"><img src="./preview/marine/project-space-analyzer-light.svg" width="36%" alt=""/></a><a href="https://github.com/AlexJaLolEyy/Regenbogenbande"><img src="./preview/marine/project-regenbogenbande-light.svg" width="36%" alt=""/></a><img src="./preview/marine/project-game-light.svg" width="28%" alt=""/>
+</div><div style="background:#0d1117;padding:16px;margin:0 0 16px;border:1px solid #30363d;border-radius:8px">
+<h3 style="font-family:system-ui;color:#eee;margin:0 0 12px">ice · dark</h3>
+<img src="./preview/ice/header-dark.svg" width="100%" alt=""/>
+<br /><br />
+<a href="https://github.com/AlexJaLolEyy/space-analyzer"><img src="./preview/ice/project-space-analyzer-dark.svg" width="36%" alt=""/></a><a href="https://github.com/AlexJaLolEyy/Regenbogenbande"><img src="./preview/ice/project-regenbogenbande-dark.svg" width="36%" alt=""/></a><img src="./preview/ice/project-game-dark.svg" width="28%" alt=""/>
+</div><div style="background:#ffffff;padding:16px;margin:0 0 16px;border:1px solid #30363d;border-radius:8px">
+<h3 style="font-family:system-ui;color:#111;margin:0 0 12px">ice · light</h3>
+<img src="./preview/ice/header-light.svg" width="100%" alt=""/>
+<br /><br />
+<a href="https://github.com/AlexJaLolEyy/space-analyzer"><img src="./preview/ice/project-space-analyzer-light.svg" width="36%" alt=""/></a><a href="https://github.com/AlexJaLolEyy/Regenbogenbande"><img src="./preview/ice/project-regenbogenbande-light.svg" width="36%" alt=""/></a><img src="./preview/ice/project-game-light.svg" width="28%" alt=""/>
+</div><div style="background:#0d1117;padding:16px;margin:0 0 16px;border:1px solid #30363d;border-radius:8px">
+<h3 style="font-family:system-ui;color:#eee;margin:0 0 12px">cream · dark</h3>
+<img src="./preview/cream/header-dark.svg" width="100%" alt=""/>
+<br /><br />
+<a href="https://github.com/AlexJaLolEyy/space-analyzer"><img src="./preview/cream/project-space-analyzer-dark.svg" width="36%" alt=""/></a><a href="https://github.com/AlexJaLolEyy/Regenbogenbande"><img src="./preview/cream/project-regenbogenbande-dark.svg" width="36%" alt=""/></a><img src="./preview/cream/project-game-dark.svg" width="28%" alt=""/>
+</div><div style="background:#ffffff;padding:16px;margin:0 0 16px;border:1px solid #30363d;border-radius:8px">
+<h3 style="font-family:system-ui;color:#111;margin:0 0 12px">cream · light</h3>
+<img src="./preview/cream/header-light.svg" width="100%" alt=""/>
+<br /><br />
+<a href="https://github.com/AlexJaLolEyy/space-analyzer"><img src="./preview/cream/project-space-analyzer-light.svg" width="36%" alt=""/></a><a href="https://github.com/AlexJaLolEyy/Regenbogenbande"><img src="./preview/cream/project-regenbogenbande-light.svg" width="36%" alt=""/></a><img src="./preview/cream/project-game-light.svg" width="28%" alt=""/>
+</div></section><section style="max-width:850px;margin:0 auto 48px;padding:24px;background:#0d1117;border-radius:12px">
+<h2 style="font-family:system-ui;color:#eee">marine · dark</h2>
+<img src="./preview/marine/header-dark.svg" width="100%" alt=""/>
+<br />
+<img src="./preview/marine/about-dark.svg" width="100%" alt=""/>
+<br />
+<a href="https://github.com/AlexJaLolEyy/space-analyzer"><img src="./preview/marine/project-space-analyzer-dark.svg" width="36%" alt=""/></a><a href="https://github.com/AlexJaLolEyy/Regenbogenbande"><img src="./preview/marine/project-regenbogenbande-dark.svg" width="36%" alt=""/></a><img src="./preview/marine/project-game-dark.svg" width="28%" alt=""/>
+<br />
+<img src="./preview/marine/stack-dark.svg" width="100%" alt=""/>
+<br />
+<img src="./preview/marine/activity-dark.svg" width="100%" alt=""/>
+<br />
+<a href="mailto:alexanderbenski@gmail.com"><img src="./preview/marine/btn-email-dark.svg" width="51%" alt=""/></a><a href="https://www.linkedin.com/in/alexander-benski"><img src="./preview/marine/btn-linkedin-dark.svg" width="49%" alt=""/></a><br /><img src="./preview/marine/btn-discord-dark.svg" width="51%" alt=""/><img src="./preview/marine/btn-portfolio-dark.svg" width="49%" alt=""/>
+</section><section style="max-width:850px;margin:0 auto 48px;padding:24px;background:#ffffff;border-radius:12px">
+<h2 style="font-family:system-ui;color:#111">marine · light</h2>
+<img src="./preview/marine/header-light.svg" width="100%" alt=""/>
+<br />
+<img src="./preview/marine/about-light.svg" width="100%" alt=""/>
+<br />
+<a href="https://github.com/AlexJaLolEyy/space-analyzer"><img src="./preview/marine/project-space-analyzer-light.svg" width="36%" alt=""/></a><a href="https://github.com/AlexJaLolEyy/Regenbogenbande"><img src="./preview/marine/project-regenbogenbande-light.svg" width="36%" alt=""/></a><img src="./preview/marine/project-game-light.svg" width="28%" alt=""/>
+<br />
+<img src="./preview/marine/stack-light.svg" width="100%" alt=""/>
+<br />
+<img src="./preview/marine/activity-light.svg" width="100%" alt=""/>
+<br />
+<a href="mailto:alexanderbenski@gmail.com"><img src="./preview/marine/btn-email-light.svg" width="51%" alt=""/></a><a href="https://www.linkedin.com/in/alexander-benski"><img src="./preview/marine/btn-linkedin-light.svg" width="49%" alt=""/></a><br /><img src="./preview/marine/btn-discord-light.svg" width="51%" alt=""/><img src="./preview/marine/btn-portfolio-light.svg" width="49%" alt=""/>
+</section><section style="max-width:850px;margin:0 auto 48px;padding:24px;background:#0d1117;border-radius:12px">
+<h2 style="font-family:system-ui;color:#eee">ice · dark</h2>
+<img src="./preview/ice/header-dark.svg" width="100%" alt=""/>
+<br />
+<img src="./preview/ice/about-dark.svg" width="100%" alt=""/>
+<br />
+<a href="https://github.com/AlexJaLolEyy/space-analyzer"><img src="./preview/ice/project-space-analyzer-dark.svg" width="36%" alt=""/></a><a href="https://github.com/AlexJaLolEyy/Regenbogenbande"><img src="./preview/ice/project-regenbogenbande-dark.svg" width="36%" alt=""/></a><img src="./preview/ice/project-game-dark.svg" width="28%" alt=""/>
+<br />
+<img src="./preview/ice/stack-dark.svg" width="100%" alt=""/>
+<br />
+<img src="./preview/ice/activity-dark.svg" width="100%" alt=""/>
+<br />
+<a href="mailto:alexanderbenski@gmail.com"><img src="./preview/ice/btn-email-dark.svg" width="51%" alt=""/></a><a href="https://www.linkedin.com/in/alexander-benski"><img src="./preview/ice/btn-linkedin-dark.svg" width="49%" alt=""/></a><br /><img src="./preview/ice/btn-discord-dark.svg" width="51%" alt=""/><img src="./preview/ice/btn-portfolio-dark.svg" width="49%" alt=""/>
+</section><section style="max-width:850px;margin:0 auto 48px;padding:24px;background:#ffffff;border-radius:12px">
+<h2 style="font-family:system-ui;color:#111">ice · light</h2>
+<img src="./preview/ice/header-light.svg" width="100%" alt=""/>
+<br />
+<img src="./preview/ice/about-light.svg" width="100%" alt=""/>
+<br />
+<a href="https://github.com/AlexJaLolEyy/space-analyzer"><img src="./preview/ice/project-space-analyzer-light.svg" width="36%" alt=""/></a><a href="https://github.com/AlexJaLolEyy/Regenbogenbande"><img src="./preview/ice/project-regenbogenbande-light.svg" width="36%" alt=""/></a><img src="./preview/ice/project-game-light.svg" width="28%" alt=""/>
+<br />
+<img src="./preview/ice/stack-light.svg" width="100%" alt=""/>
+<br />
+<img src="./preview/ice/activity-light.svg" width="100%" alt=""/>
+<br />
+<a href="mailto:alexanderbenski@gmail.com"><img src="./preview/ice/btn-email-light.svg" width="51%" alt=""/></a><a href="https://www.linkedin.com/in/alexander-benski"><img src="./preview/ice/btn-linkedin-light.svg" width="49%" alt=""/></a><br /><img src="./preview/ice/btn-discord-light.svg" width="51%" alt=""/><img src="./preview/ice/btn-portfolio-light.svg" width="49%" alt=""/>
+</section><section style="max-width:850px;margin:0 auto 48px;padding:24px;background:#0d1117;border-radius:12px">
+<h2 style="font-family:system-ui;color:#eee">cream · dark</h2>
+<img src="./preview/cream/header-dark.svg" width="100%" alt=""/>
+<br />
+<img src="./preview/cream/about-dark.svg" width="100%" alt=""/>
+<br />
+<a href="https://github.com/AlexJaLolEyy/space-analyzer"><img src="./preview/cream/project-space-analyzer-dark.svg" width="36%" alt=""/></a><a href="https://github.com/AlexJaLolEyy/Regenbogenbande"><img src="./preview/cream/project-regenbogenbande-dark.svg" width="36%" alt=""/></a><img src="./preview/cream/project-game-dark.svg" width="28%" alt=""/>
+<br />
+<img src="./preview/cream/stack-dark.svg" width="100%" alt=""/>
+<br />
+<img src="./preview/cream/activity-dark.svg" width="100%" alt=""/>
+<br />
+<a href="mailto:alexanderbenski@gmail.com"><img src="./preview/cream/btn-email-dark.svg" width="51%" alt=""/></a><a href="https://www.linkedin.com/in/alexander-benski"><img src="./preview/cream/btn-linkedin-dark.svg" width="49%" alt=""/></a><br /><img src="./preview/cream/btn-discord-dark.svg" width="51%" alt=""/><img src="./preview/cream/btn-portfolio-dark.svg" width="49%" alt=""/>
+</section><section style="max-width:850px;margin:0 auto 48px;padding:24px;background:#ffffff;border-radius:12px">
+<h2 style="font-family:system-ui;color:#111">cream · light</h2>
+<img src="./preview/cream/header-light.svg" width="100%" alt=""/>
+<br />
+<img src="./preview/cream/about-light.svg" width="100%" alt=""/>
+<br />
+<a href="https://github.com/AlexJaLolEyy/space-analyzer"><img src="./preview/cream/project-space-analyzer-light.svg" width="36%" alt=""/></a><a href="https://github.com/AlexJaLolEyy/Regenbogenbande"><img src="./preview/cream/project-regenbogenbande-light.svg" width="36%" alt=""/></a><img src="./preview/cream/project-game-light.svg" width="28%" alt=""/>
+<br />
+<img src="./preview/cream/stack-light.svg" width="100%" alt=""/>
+<br />
+<img src="./preview/cream/activity-light.svg" width="100%" alt=""/>
+<br />
+<a href="mailto:alexanderbenski@gmail.com"><img src="./preview/cream/btn-email-light.svg" width="51%" alt=""/></a><a href="https://www.linkedin.com/in/alexander-benski"><img src="./preview/cream/btn-linkedin-light.svg" width="49%" alt=""/></a><br /><img src="./preview/cream/btn-discord-light.svg" width="51%" alt=""/><img src="./preview/cream/btn-portfolio-light.svg" width="49%" alt=""/>
+</section></body></html>
