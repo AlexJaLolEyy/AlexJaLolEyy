@@ -1,0 +1,51 @@
+name: Update Age Badge
+
+on:
+  schedule:
+    - cron: "0 1 4 1 *" # Runs every year on January 4th at 01:00 UTC
+  workflow_dispatch:
+
+jobs:
+  update-age:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Calculate age and update SVG
+        run: |
+          python3 - << 'EOF'
+          from datetime import date
+          from pathlib import Path
+
+          birth = date(2004, 1, 4)
+          today = date.today()
+          age = today.year - birth.year - ((today.month, today.day) < (birth.month, birth.day))
+
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="84" height="28" role="img" aria-label="AGE: {age}">
+            <title>AGE: {age}</title>
+            <g shape-rendering="crispEdges">
+              <rect width="46" height="28" fill="#2A273F"/>
+              <rect x="46" width="38" height="28" fill="#60598F"/>
+            </g>
+            <g fill="#FFFFFF" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" text-rendering="geometricPrecision" font-size="100">
+              <text transform="scale(.1)" x="230" y="175" textLength="240" fill="#E5E5F0">AGE</text>
+              <text transform="scale(.1)" x="650" y="175" textLength="160" fill="#FFFFFF" font-weight="bold">{age}</text>
+            </g>
+          </svg>
+          '''
+          Path("assets/age-badge.svg").write_text(svg, encoding="utf-8")
+          print(f"Updated age badge to {age}")
+          EOF
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet assets/age-badge.svg && exit 0
+          git add assets/age-badge.svg
+          git commit -m "chore: update age badge [skip ci]"
+          git push

@@ -1,0 +1,55 @@
+name: Generate Lowlighter Metrics
+
+on:
+  push:
+    branches:
+      - rework/profile-v2
+    paths:
+      - .github/workflows/metrics.yml
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Generate Dark Metrics SVG
+        uses: lowlighter/metrics@latest
+        with:
+          filename: assets/metrics-dark.svg
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          user: ${{ github.repository_owner }}
+          template: classic
+          base: header, activity, community, repositories, metadata
+          config_timezone: Europe/Berlin
+          config_twemoji: yes
+          plugin_languages: yes
+          plugin_languages_limit: 6
+          plugin_languages_ignored: html, css
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          plugin_followup: yes
+          base_indepth: yes
+
+      - name: Generate Light Metrics SVG
+        uses: lowlighter/metrics@latest
+        with:
+          filename: assets/metrics-light.svg
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          user: ${{ github.repository_owner }}
+          template: classic
+          base: header, activity, community, repositories, metadata
+          config_timezone: Europe/Berlin
+          config_twemoji: yes
+          config_display: large
+          plugin_languages: yes
+          plugin_languages_limit: 6
+          plugin_languages_ignored: html, css
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          plugin_followup: yes
+          base_indepth: yes

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="28" role="img" aria-label="AGE: 22">
+  <title>AGE: 22</title>
+  <g shape-rendering="crispEdges">
+    <rect width="46" height="28" fill="#2A273F"/>
+    <rect x="46" width="38" height="28" fill="#60598F"/>
+  </g>
+  <g fill="#FFFFFF" text-anchor="middle" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" text-rendering="geometricPrecision" font-size="100">
+    <text transform="scale(.1)" x="230" y="175" textLength="240" fill="#E5E5F0">AGE</text>
+    <text transform="scale(.1)" x="650" y="175" textLength="160" fill="#FFFFFF" font-weight="bold">22</text>
+  </g>
+</svg>

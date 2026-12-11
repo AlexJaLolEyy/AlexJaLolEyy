@@ -1,0 +1,46 @@
+<svg width="1000" height="175" viewBox="0 0 1000 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1000" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F7FB"/>
+      <stop offset="52%" stop-color="#EFEBF8"/>
+      <stop offset="100%" stop-color="#E5DEF4"/>
+    </linearGradient>
+    <linearGradient id="accent-line-light" x1="220" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60598F" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#60598F" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#60598F" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="175" rx="20" fill="url(#bg-light)"/>
+  <rect x="0.5" y="0.5" width="999" height="174" rx="19.5" stroke="#60598F" stroke-opacity="0.22"/>
+
+  <!-- Subtle corner grid dots -->
+  <g fill="#60598F" fill-opacity="0.2">
+    <circle cx="36" cy="30" r="2"/><circle cx="52" cy="30" r="2"/><circle cx="68" cy="30" r="2"/>
+    <circle cx="36" cy="46" r="2"/><circle cx="52" cy="46" r="2"/>
+    <circle cx="932" cy="129" r="2"/><circle cx="948" cy="129" r="2"/><circle cx="964" cy="129" r="2"/>
+    <circle cx="948" cy="145" r="2"/><circle cx="964" cy="145" r="2"/>
+  </g>
+
+  <!-- Left Code Icon Badge -->
+  <rect x="78" y="57" width="60" height="60" rx="16" fill="#FFFFFF" stroke="#60598F" stroke-opacity="0.28" stroke-width="1.5"/>
+  <path d="M98 79L89 87L98 95" stroke="#60598F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M118 79L127 87L118 95" stroke="#60598F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M111 75L105 99" stroke="#1A1826" stroke-opacity="0.85" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Right UI Layers Icon Badge -->
+  <rect x="862" y="57" width="60" height="60" rx="16" fill="#FFFFFF" stroke="#60598F" stroke-opacity="0.28" stroke-width="1.5"/>
+  <path d="M892 73L910 82L892 91L874 82L892 73Z" stroke="#60598F" stroke-width="2.3" stroke-linejoin="round"/>
+  <path d="M874 90L892 99L910 90" stroke="#1A1826" stroke-opacity="0.85" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M874 98L892 107L910 98" stroke="#60598F" stroke-opacity="0.7" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Center Typography -->
+  <text x="50%" y="41%" dominant-baseline="middle" text-anchor="middle" font-size="40" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" fill="#1A1826" font-weight="700" letter-spacing="-0.5">
+    Hi, I'm Alex 👋
+  </text>
+  <rect x="240" y="96" width="520" height="1.5" fill="url(#accent-line-light)"/>
+  <text x="50%" y="71%" dominant-baseline="middle" text-anchor="middle" font-size="19" font-family="Fira Code, JetBrains Mono, monospace" fill="#4C4378" font-weight="600" letter-spacing="0.3">
+    Turning ideas into clean, scalable web products
+  </text>
+</svg>
