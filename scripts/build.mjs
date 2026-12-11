@@ -157,7 +157,7 @@ function writeOutputs(targetDir = ASSETS) {
   }
 }
 
-/** Remove root assets/*.svg not produced this run (e.g. legacy views row). */
+/** Remove root assets/*.svg not produced this run (e.g. retired layouts). */
 function pruneStaleSvgs() {
   if (!existsSync(ASSETS)) return;
   const keep = new Set(outputs.map((o) => o.file.replace(/.*[\\/]/, '')));
@@ -171,8 +171,14 @@ function renderPreviewPalette(pid, mode, dir, stats) {
   const pal = PALETTES[pid];
   assertThemeContrast(pal[mode], `${pid}-${mode}`);
   const theme = pal[mode];
+  const viewsPayload = {
+    views: stats.views,
+    profile: stats.profile,
+    updated: stats.updated,
+  };
   const files = [
     [`header-${mode}.svg`, renderHeader(theme, mode, { views: stats.views, showViews: false })],
+    [`views-${mode}.svg`, renderViews(theme, mode, viewsPayload)],
     [`about-${mode}.svg`, renderAbout(theme, mode)],
     ...PROJECTS.map((p) => [`project-${p.id}-${mode}.svg`, renderProject(theme, mode, p)]),
     [`project-game-${mode}.svg`, renderGame(theme, mode)],
@@ -230,6 +236,8 @@ function previewSection(pid, mode) {
   return `<section style="max-width:850px;margin:0 auto 48px;padding:24px;background:${pageBg};border-radius:12px">
 <h2 style="font-family:system-ui;color:${fg}">${pid} · ${mode}</h2>
 <img src="${base}/header-${mode}.svg" width="100%" alt=""/>
+${br}
+<img src="${base}/views-${mode}.svg" width="100%" alt=""/>
 ${br}
 <img src="${base}/about-${mode}.svg" width="100%" alt=""/>
 ${br}
@@ -327,7 +335,7 @@ async function main() {
   }
 
   outputs.length = 0;
-  renderAll(stored, { showViewsInHeader: false, includeViewsRow: false });
+  renderAll(stored, { showViewsInHeader: false, includeViewsRow: true });
 
   enforceSizeLimits();
   writeOutputs();

@@ -5,6 +5,13 @@
   <img src="./assets/header-light.svg" width="100%" alt="Alexander Benski, Frontend Engineer and UI/UX Designer in Nuremberg, Germany. Designing in Figma, shipping in Next.js. 22 years old, German and English." />
 </picture>
 
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/views-dark.svg" />
+  <img src="./assets/views-light.svg" width="100%" alt="GitHub profile statistics updated daily: profile views, followers, public repositories, stars, and GitHub member since year." />
+</picture>
+
 <p>Frontend Engineer in Nuremberg, Germany · Next.js, React, TypeScript, Tailwind CSS · UI/UX design in Figma</p>
 
 <br />
