@@ -6,7 +6,7 @@ const outDir = join(dirname(fileURLToPath(import.meta.url)), '..', 'assets', 'sr
 const outPath = join(outDir, 'avatar.png');
 
 mkdirSync(outDir, { recursive: true });
-const res = await fetch('https://github.com/AlexJaLolEyy.png?size=96', {
+const res = await fetch('https://github.com/AlexJaLolEyy.png?size=80', {
   redirect: 'follow',
   headers: { 'User-Agent': 'AlexJaLolEyy-profile-build' },
 });

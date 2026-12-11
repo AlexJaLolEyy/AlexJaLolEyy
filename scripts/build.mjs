@@ -1,4 +1,13 @@
-import { mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync, existsSync } from 'fs';
+import {
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  statSync,
+  unlinkSync,
+  writeFileSync,
+  existsSync,
+} from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { PROJECTS } from './content.mjs';
@@ -145,6 +154,16 @@ function writeOutputs(targetDir = ASSETS) {
   for (const { file, svg } of outputs) {
     const dest = targetDir === ASSETS ? file : join(targetDir, file.replace(/.*[\\/]/, ''));
     writeFileSync(dest, svg, 'utf8');
+  }
+}
+
+/** Remove root assets/*.svg not produced this run (e.g. legacy views row). */
+function pruneStaleSvgs() {
+  if (!existsSync(ASSETS)) return;
+  const keep = new Set(outputs.map((o) => o.file.replace(/.*[\\/]/, '')));
+  for (const name of readdirSync(ASSETS)) {
+    if (!name.endsWith('.svg') || keep.has(name)) continue;
+    unlinkSync(join(ASSETS, name));
   }
 }
 
@@ -308,10 +327,11 @@ async function main() {
   }
 
   outputs.length = 0;
-  renderAll(stored, { showViewsInHeader: false, includeViewsRow: true });
+  renderAll(stored, { showViewsInHeader: false, includeViewsRow: false });
 
   enforceSizeLimits();
   writeOutputs();
+  pruneStaleSvgs();
   enforceAssetsDirLimit();
 }
 
